@@ -1,4 +1,4 @@
-Put this inside maven.yml:
+
 name: Java CI with Maven
 on:
   push:
